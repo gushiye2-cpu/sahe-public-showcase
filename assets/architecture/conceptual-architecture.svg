@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 550" role="img" aria-labelledby="title description">
+  <title id="title">SAHE conceptual architecture</title>
+  <desc id="description">Authorized sources feed data processing and validation, then trusted knowledge. AI models and agents use the knowledge to support hospitality applications. Evaluation of application behavior informs validation and model behavior. Human oversight governs approvals and evidence use.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#3b6969"/>
+    </marker>
+    <marker id="review-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#76517f"/>
+    </marker>
+  </defs>
+  <rect x="1" y="1" width="838" height="548" rx="22" fill="#f7faf9" stroke="#a6bdbb" stroke-width="2"/>
+  <g font-family="system-ui, sans-serif">
+    <text x="38" y="48" font-size="26" font-weight="700" fill="#142f32">Conceptual architecture</text>
+    <text x="38" y="76" font-size="15" fill="#415b5f">Evidence and oversight in hospitality AI</text>
+    <g fill="none" stroke="#3b6969" stroke-width="2.4" marker-end="url(#arrow)">
+      <path d="M 252 154 H 307"/>
+      <path d="M 534 154 H 588"/>
+      <path d="M 694 200 V 254"/>
+      <path d="M 588 302 H 534"/>
+      <path d="M 420 348 V 414"/>
+    </g>
+    <g fill="none" stroke="#76517f" stroke-width="2.4" stroke-dasharray="6 5" marker-end="url(#review-arrow)">
+      <path d="M 307 460 H 278 V 178 H 307"/>
+      <path d="M 534 460 H 560 V 325 H 588"/>
+      <path d="M 143 414 V 200"/>
+    </g>
+    <g fill="#e9f3ef" stroke="#94b8ad" stroke-width="1.5">
+      <rect x="38" y="108" width="214" height="92" rx="12"/>
+      <rect x="307" y="108" width="227" height="92" rx="12"/>
+      <rect x="588" y="108" width="214" height="92" rx="12"/>
+      <rect x="588" y="254" width="214" height="94" rx="12"/>
+    </g>
+    <rect x="307" y="254" width="227" height="94" rx="12" fill="#dcece7" stroke="#77a393" stroke-width="1.5"/>
+    <g fill="#f3edf5" stroke="#bb9fc2" stroke-width="1.5">
+      <rect x="307" y="414" width="227" height="92" rx="12"/>
+      <rect x="38" y="414" width="214" height="92" rx="12"/>
+    </g>
+    <g fill="#142f32" font-size="17" font-weight="650">
+      <text x="55" y="138">Authorized<tspan x="55" dy="21">data sources</tspan></text>
+      <text x="324" y="138">Data processing<tspan x="324" dy="21">and validation</tspan></text>
+      <text x="605" y="138">Trusted knowledge<tspan x="605" dy="21">infrastructure</tspan></text>
+      <text x="605" y="291">AI models and agents</text>
+      <text x="324" y="291">Hospitality applications</text>
+      <text x="324" y="443">Evaluation<tspan x="324" dy="21">and verification</tspan></text>
+      <text x="55" y="443">Human oversight<tspan x="55" dy="21">and governance</tspan></text>
+    </g>
+    <g fill="#415b5f" font-size="14">
+      <text x="55" y="181">Operator-approved material</text>
+      <text x="324" y="181">Provenance and scope</text>
+      <text x="605" y="181">Reviewed evidence</text>
+      <text x="605" y="320">Draft and escalate</text>
+      <text x="324" y="320">Restaurant AI and Hotel AI</text>
+      <text x="324" y="488">Check evidence and behavior</text>
+      <text x="55" y="488">Approvals and review</text>
+    </g>
+    <g font-size="14" fill="#415b5f">
+      <path d="M 605 441 h 29" stroke="#3b6969" stroke-width="2.4"/>
+      <text x="646" y="446">Information flow</text>
+      <path d="M 605 473 h 29" stroke="#76517f" stroke-width="2.4" stroke-dasharray="6 5"/>
+      <text x="646" y="478">Review and feedback</text>
+    </g>
+  </g>
+</svg>
